@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Main body -->
+  <rect x="8" y="8" width="8" height="8" rx="1" />
+  <!-- Solar panels -->
+  <rect x="1" y="10" width="6" height="4" rx="0.5" />
+  <rect x="17" y="10" width="6" height="4" rx="0.5" />
+  <!-- Panel lines -->
+  <line x1="2.5" y1="10" x2="2.5" y2="14" />
+  <line x1="4.5" y1="10" x2="4.5" y2="14" />
+  <line x1="19.5" y1="10" x2="19.5" y2="14" />
+  <line x1="21.5" y1="10" x2="21.5" y2="14" />
+  <!-- Antenna -->
+  <line x1="12" y1="8" x2="12" y2="4" />
+  <circle cx="12" cy="3" r="1" />
+  <!-- Signal waves -->
+  <path d="M9 2 Q12 0 15 2" fill="none" />
+</svg>

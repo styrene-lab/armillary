@@ -1,0 +1,12 @@
+apiVersion: cert-manager.io/v1
+kind: Certificate
+metadata:
+  name: armillary-tls
+  namespace: default
+spec:
+  secretName: armillary-tls
+  issuerRef:
+    name: letsencrypt-production
+    kind: ClusterIssuer
+  dnsNames:
+    - armillary.k8s.vanderlyn.house
